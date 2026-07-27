@@ -1,0 +1,6 @@
+{
+  "name": "Vibeat",
+  "description": "Offline-first premium Android music player with VibeAI local audio intelligence and VibeMix auto-DJ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
